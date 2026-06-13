@@ -1,0 +1,5 @@
+# secrets
+.env
+
+# VHS demo
+docs/demo.gif
